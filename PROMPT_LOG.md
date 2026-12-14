@@ -72,3 +72,15 @@ The project will be graded on a 10-point scale and will be worth 10% of your fin
 ### Work achieved
 
 Built a new two-page website around the student's existing Perceive Paradox concept. The overview explains the game idea, observation rule, island setting, and author background. The mechanic page uses native SVG and JavaScript to show a moving object switching between solid and code representations, with viewing-window, cover, Start/Pause, Step, and Reset controls. Added a responsive CSS Grid layout, local diagrams, keyboard access, and status text. Created the required feature checklist and README with Getting Started and the full feature list. Checked syntax, local references, desktop/mobile layout, browser controls, and the simulation logic. Continuous animation was verified in the in-app preview; Safari's background capture did not advance animation frames during its control check. Packaged the website and documentation as final.zip and committed the source to the separate public GitHub repository sxss1weL/perceive-paradox-web-final. i6 publication remains incomplete and requires the account holder's login and upload; the server rejected the available SSH authentication.
+
+## Prompt 2 - December 14, 2026
+
+### Prompt text
+
+```text
+你完成了所有要求吗还有extra credits，再检查一遍
+```
+
+### Work achieved
+
+Reviewed each final-project rubric item. Confirmed two original pages, the required documentation, valid HTML structure and local links, JavaScript syntax, and complete ZIP contents. Checked text contrast: dark text on white is 14.96:1 and brown on white is 5.87:1. Rechecked the overview and mechanic at 320 pixels, plus the mechanic at 700, 701, and 1440 pixels; there was no horizontal overflow and the columns switched at the intended breakpoint. Verified keyboard focus, the range input, Step in solid and code states, covering, continuous code-state motion, pause, and Reset. The in-app browser console had no errors or warnings. Confirmed that the GitHub repository is public and contains real commits. Both public i6 HTML URLs returned HTTP 403, so the publication requirement remains incomplete. Updated the documentation and regenerated final.zip, with this review committed and pushed to GitHub. No website code changes were needed.

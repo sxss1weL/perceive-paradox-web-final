@@ -70,6 +70,7 @@ final/
 - Both pages were inspected in the in-app browser at desktop and mobile widths. The 375-pixel and 1280-pixel layouts had no horizontal overflow.
 - The in-app preview confirmed range input, covering, movement in code state, pause, deterministic Step, and Reset. Its console contained no errors or warnings.
 - Safari was used to check navigation, the local illustration, covering, Step, and Reset. Continuous animation was verified in the in-app preview; Safari's background capture did not advance animation frames during the automated check.
+- A second review on December 14 checked the overview and mechanic at 320 pixels, and the mechanic at 700, 701, and 1440 pixels. No horizontal overflow was found. Keyboard focus, state changes, continuous code-state motion, pause, and Reset passed; there were no in-app console errors or warnings. Text contrast is 14.96:1 for dark text on white and 5.87:1 for the brown accent on white.
 
 ## Publishing and submission
 
@@ -77,7 +78,7 @@ Upload the `final` folder to `public_html` on i6. The intended URL is:
 
 `https://i6.cims.nyu.edu/~xs2612/final/`
 
-i6 publication is pending the account holder's login and upload. The server is reachable, but the available SSH login was rejected. After uploading, open both pages at the public URL and check the sketch once more before submitting the link to Brightspace.
+i6 publication is not complete. On December 14, both public HTML URLs returned HTTP 403. The server is reachable, but the available SSH login was rejected. The account holder needs to upload the project or correct its public web permissions. Open both pages at the public URL and check the sketch once more before submitting the link to Brightspace.
 
 The submission archive is `final.zip`. It contains this folder, including all three required Markdown files, and excludes Git history and operating-system metadata.
 
@@ -85,4 +86,4 @@ The project source has also been committed to [GitHub](https://github.com/sxss1w
 
 ## Development record
 
-Codex assisted with the implementation, documentation, and checks, as permitted by the final-project instructions. `PROMPT_LOG.md` records the final-project prompt and outcome; `FEATURES.md` records the completed components and remaining publication step.
+Codex assisted with the implementation, documentation, and checks, as permitted by the final-project instructions. `PROMPT_LOG.md` records the final-project prompts and outcomes; `FEATURES.md` records the completed components and remaining publication step.
