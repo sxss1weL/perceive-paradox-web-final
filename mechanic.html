@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive 2D sketch of the observation rule in Perceive Paradox.">
+    <title>Mechanic Sketch - Perceive Paradox</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="mechanic.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="site-name" href="index.html">Xiaosu Shang</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Project</a>
+            <a href="mechanic.html" aria-current="page">Mechanic sketch</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <h1>Mechanic sketch</h1>
+        <p class="page-intro">A small 2D experiment with the observation rule. Move the viewing window or cover it, then check whether the object's position keeps changing.</p>
+        <noscript><p>This interactive sketch needs JavaScript. You can still read the <a href="index.html">project description</a>.</p></noscript>
+
+        <div class="experiment-grid">
+            <section aria-labelledby="view-heading">
+                <h2 id="view-heading">The view</h2>
+                <figure class="stage">
+                    <svg viewBox="0 0 640 300" role="img" aria-labelledby="stage-title stage-description">
+                        <title id="stage-title">Moving object and viewing window</title>
+                        <desc id="stage-description">A cube is solid when it overlaps the viewing window. It is drawn as a dashed code outline when outside the window or when the view is covered.</desc>
+                        <path class="track" d="M40 235H600 M80 230V240 M200 230V240 M320 230V240 M440 230V240 M560 230V240"></path>
+                        <rect id="view-window" class="view-window" x="230" y="38" width="180" height="204" rx="2"></rect>
+                        <g id="view-cover" class="view-cover" style="display:none">
+                            <rect x="0" y="38" width="180" height="204" rx="2"></rect>
+                            <path d="M0 38L180 242 M180 38L0 242"></path>
+                        </g>
+                        <g id="object-position" transform="translate(320 154)">
+                            <g id="solid-object">
+                                <polygon class="cube-top" points="-30,-18 0,-36 30,-18 0,0"></polygon>
+                                <polygon class="cube-front" points="-30,-18 0,0 0,38 -30,20"></polygon>
+                                <polygon class="cube-side" points="0,0 30,-18 30,20 0,38"></polygon>
+                            </g>
+                            <g id="code-object" class="code-object" style="display:none">
+                                <rect x="-30" y="-26" width="60" height="64" rx="2"></rect>
+                                <path d="M-18 -10H18 M-18 3H6 M-18 16H18"></path>
+                            </g>
+                        </g>
+                    </svg>
+                    <figcaption>The outlined window represents the part being observed.</figcaption>
+                </figure>
+                <p id="state-status" class="state-status" role="status" aria-live="polite">Solid: the object is in view.</p>
+                <div class="motion-controls" aria-label="Motion controls">
+                    <button id="motion-toggle" type="button" aria-pressed="false" disabled>Start motion</button>
+                    <button id="step-button" class="secondary" type="button" disabled>Step</button>
+                    <button id="reset-button" class="secondary" type="button" disabled>Reset</button>
+                </div>
+                <p class="hint">Motion starts only when you choose Start. Use Step to inspect one change at a time.</p>
+            </section>
+
+            <section class="controls-panel" aria-labelledby="controls-heading">
+                <h2 id="controls-heading">Change what is seen</h2>
+                <label for="view-position">Viewing window position</label>
+                <input id="view-position" type="range" min="0" max="100" value="50" disabled>
+                <div class="range-labels" aria-hidden="true"><span>Left</span><span>Right</span></div>
+                <label class="check-label"><input id="cover-toggle" type="checkbox" disabled> Cover the view</label>
+                <p class="hint">Covering the view changes the object to code, while its motion continues.</p>
+                <h3>Object data</h3>
+                <pre id="object-data" aria-label="Current object data">position: 320.0 px
+velocity: +48 px/s
+representation: solid
+simulation time: 0.0 s</pre>
+            </section>
+        </div>
+
+        <section class="content-section" aria-labelledby="try-heading">
+            <h2 id="try-heading">Things to try</h2>
+            <ol class="try-list">
+                <li>Start the motion and watch the object cross the window boundary.</li>
+                <li>Cover the view. The representation changes, but the position keeps updating.</li>
+                <li>Pause, move the viewing window with the slider, then press Step.</li>
+                <li>Reset to return the object and controls to their starting positions.</li>
+            </ol>
+            <p>This is a simplified browser illustration of the idea. VecPerceiver and the full first-person game are separate work in progress.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Xiaosu Shang</p>
+        <a href="mailto:xs2612@nyu.edu">xs2612@nyu.edu</a>
+    </footer>
+</body>
+</html>
