@@ -66,6 +66,7 @@ final/
 ## Verification
 
 - JavaScript syntax, HTML nesting, IDs, labels, local links, image references, and SVG syntax were checked.
+- The simulation logic was checked for continued movement in code state, track bounds, animation updates, Step, pause, hidden-tab pause, and Reset.
 - Both pages were inspected in the in-app browser at desktop and mobile widths. The 375-pixel and 1280-pixel layouts had no horizontal overflow.
 - The in-app preview confirmed range input, covering, movement in code state, pause, deterministic Step, and Reset. Its console contained no errors or warnings.
 - Safari was used to check navigation, the local illustration, covering, Step, and Reset. Continuous animation was verified in the in-app preview; Safari's background capture did not advance animation frames during the automated check.
@@ -78,7 +79,9 @@ Upload the `final` folder to `public_html` on i6. The intended URL is:
 
 i6 publication is pending the account holder's login and upload. The server is reachable, but the available SSH login was rejected. After uploading, open both pages at the public URL and check the sketch once more before submitting the link to Brightspace.
 
-The submission ZIP should contain this folder, including all three required Markdown files, and exclude Git history and operating-system metadata.
+The submission archive is `final.zip`. It contains this folder, including all three required Markdown files, and excludes Git history and operating-system metadata.
+
+The project source has also been committed to [GitHub](https://github.com/sxss1weL/perceive-paradox-web-final) for the optional GitHub credit. The repository is separate from the previous assignments.
 
 ## Development record
 

@@ -9,6 +9,6 @@
 - [x] Accessibility: native keyboard controls, visible focus, a skip link, SVG descriptions, text status, and an explicit start for motion. Slider keyboard input and the representation's text alternative were checked in the browser.
 - [x] Browser verification: both pages, assets, and interactive states were checked in the in-app browser, with navigation, covering, Step, and Reset also checked in Safari. See README for the animation verification limit.
 - [x] README: includes Getting Started, the complete feature list, project scope, verification, and i6 publishing instructions.
-- [ ] Submission ZIP: package the final website, assets, and required Markdown files.
+- [x] Submission ZIP: `final.zip` contains the website, both SVG assets, and the required Markdown files; Git history and operating-system metadata are excluded.
 - [ ] i6 publication: awaiting the account holder's login and upload; the server rejected the available SSH authentication.
-- [ ] GitHub bonus: commit and push the final project if authenticated access is available.
+- [x] GitHub bonus: source committed and pushed to https://github.com/sxss1weL/perceive-paradox-web-final on the main branch.
